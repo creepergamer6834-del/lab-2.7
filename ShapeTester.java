@@ -9,16 +9,16 @@ public class ShapeTester {
         Kite kite = new Kite(6, 4);
 
         // One Polygon[] holds four different kinds of shape.
-        Polygon[] shapes = {rectangle, square, triangle, kite};
+        Polygon[] shapes = { rectangle, square, triangle, kite };
 
         // Uncomment each block as you finish its method.
-        // System.out.println("total area: " + tools.totalArea(shapes));
+        System.out.println("total area: " + tools.totalArea(shapes));
 
-        // System.out.println("largest: " + tools.largest(shapes));
+        System.out.println("largest: " + tools.largest(shapes));
 
-        // System.out.print(tools.describeAll(shapes));
+        System.out.print(tools.describeAll(shapes));
 
-        // tools.scaleScalableShapes(shapes, 2);
-        // System.out.println("after scaleScalableShapes(2): " + tools.totalArea(shapes));
+        tools.scaleScalableShapes(shapes, 2);
+        System.out.println("after scaleScalableShapes(2): " + tools.totalArea(shapes));
     }
 }
